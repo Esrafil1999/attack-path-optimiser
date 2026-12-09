@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attack-path-optimiser"
+version = "0.5.0"
+description = "Attack-path optimiser — cheapest fix set that provably severs every path to crown jewels, with 99% confidence reachability"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Md Esrafil Hossen" }]
+keywords = ["cybersecurity", "attack-graph", "vulnerability-management",
+            "kev", "epss", "ssvc", "defectdojo", "bloodhound"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+]
+
+# Core runs on the Python standard library only. fpdf2 is an optional
+# extra: without it the tool still writes every HTML report and prints
+# a clear message saying PDF needs `pip install fpdf2`.
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["fpdf2>=2.7"]
+all = ["fpdf2>=2.7", "scipy"]
+
+[project.scripts]
+apo = "apo.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Esrafil1999/attack-path-optimiser"
+
+[tool.setuptools.packages.find]
+include = ["apo*"]
