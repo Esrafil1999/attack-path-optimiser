@@ -1,0 +1,23 @@
+{
+  "expected": {
+    "choke_top_edge": "Helpdesk|GENERIC_ALL|IT-Admins",
+    "connection_fix_cost": 6,
+    "most_likely_probability": 1.0,
+    "paths": 40,
+    "shared_cost": 6,
+    "reachability_exact": {
+      "Domain Admins": 1.0,
+      "cloud-admin": 1.0,
+      "cluster-admin": 1.0
+    }
+  },
+  "inputs": {
+    "ad": "samples/bloodhound",
+    "cloud": "samples/cloud/aws-iam.json",
+    "data": "data",
+    "k8s": "samples/lab-02/k8s.json",
+    "nessus": "samples/lab-nessus.csv"
+  },
+  "lab": "lab-02-k8s-cicd",
+  "notes": "Hand-verified against lab/lab-02-k8s-cicd/LAB.md. Shortest path is the 3-step CI/CD path (p=0.6); most-likely paths are the deterministic AD->K8s routes (p=1.0, 7 steps). Baseline shortest-path-only sees 1 path (97.5% omitted)."
+}
