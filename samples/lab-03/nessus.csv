@@ -1,0 +1,4 @@
+Plugin ID,CVE,CVSS,Risk,Host,Protocol,Port,Name,Synopsis,Solution,Plugin Output
+20002,CVE-2017-0144,8.1,High,10.10.10.12,tcp,445,Microsoft SMBv1 Remote Code Execution (EternalBlue),The remote Windows host is missing the MS17-010 update.,Apply MS17-010.,"SMBv1 is enabled and the host is unpatched."
+20002,CVE-2017-0144,8.1,High,10.10.10.13,tcp,445,Microsoft SMBv1 Remote Code Execution (EternalBlue),The remote Windows host is missing the MS17-010 update.,Apply MS17-010.,"SMBv1 is enabled and the host is unpatched."
+20011,CVE-2025-48633,9.8,Critical,10.10.10.20,tcp,443,Remote Code Execution Vulnerability (CVE-2025-48633),The remote service is vulnerable to remote code execution.,Apply the vendor patch.,"Vulnerable service version detected."
