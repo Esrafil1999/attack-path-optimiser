@@ -1,0 +1,21 @@
+{
+  "expected": {
+    "choke_top_edge": "attacker|EXPLOITS|WS01",
+    "connection_fix_cost": 6,
+    "most_likely_probability": 0.69461,
+    "paths": 3,
+    "shared_cost": 4,
+    "reachability_exact": {
+      "DB01": 0.9069747686828551
+    }
+  },
+  "inputs": {
+    "ad": "samples/lab-03/bloodhound",
+    "cloud": "samples/lab-03/cloud-empty.json",
+    "data": "data",
+    "k8s": null,
+    "nessus": "samples/lab-03/nessus.csv"
+  },
+  "lab": "lab-03-decoy",
+  "notes": "Hand-verified against lab/lab-03-decoy/LAB.md. Shortest path (1 step, p=0.00255) is the least likely; most-likely paths are 3 steps (p=0.69461). Shared-cost ILP (4) beats edge-cost min-cut (6) because one patch removes both EternalBlue edges."
+}
