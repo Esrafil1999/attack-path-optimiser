@@ -1,0 +1,34 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+demo/venv/
+env/
+
+# Build and packaging artefacts (rebuilt by `pip install .`)
+build/
+dist/
+*.egg-info/
+attack_path_optimiser.egg-info/
+*.egg
+
+# Regenerated reports — every command writes these fresh; they are not
+# committed. Run the tool (or scripts/bench_large.py) to recreate them.
+output/
+
+# Local test / coverage artefacts
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+
+# Editor and OS files
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
