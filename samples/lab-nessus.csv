@@ -1,0 +1,6 @@
+Plugin ID,CVE,CVSS,Risk,Host,Protocol,Port,Name,Synopsis,Solution,Plugin Output
+10180,CVE-2021-44228,10.0,Critical,10.10.10.14,tcp,8080,Apache Log4j Remote Code Execution (Log4Shell),The remote Apache Log4j library is vulnerable to remote code execution via JNDI lookups.,Upgrade Log4j to 2.17.1 or later.,"Nessus detected Log4j 2.14.1 in the response header."
+20002,CVE-2017-0144,8.1,High,10.10.10.12,tcp,445,Microsoft SMBv1 Remote Code Execution (EternalBlue),The remote Windows host is missing the MS17-010 update.,Apply MS17-010.,"SMBv1 is enabled and the host is unpatched."
+20009,CVE-2022-24713,7.5,High,10.10.10.13,tcp,3000,moment.js Regular Expression Denial of Service,The remote web app ships a vulnerable moment.js version.,Upgrade moment.js to 2.29.4 or later.,"moment.js 2.29.1 detected in page source."
+20010,CVE-2021-33503,7.5,High,10.10.10.11,tcp,5000,urllib3 Regular Expression Denial of Service,The remote Python service ships a vulnerable urllib3 version.,Upgrade urllib3 to 1.26.5 or later.,"urllib3 1.26.4 detected."
+104743,,6.5,Medium,10.10.10.10,tcp,443,TLS Version 1.0 Protocol Detection,The remote service accepts TLS 1.0 connections.,Disable TLS 1.0 and use TLS 1.2 or later.,"TLS 1.0 accepted on port 443."
