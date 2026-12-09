@@ -1,0 +1,7 @@
+IP Address,Hostname,Port,NVT Name,CVE,CVSS,Severity
+10.10.10.30,lab-web-01,8080/tcp,Apache Log4j RCE (Log4Shell),CVE-2021-44228,10.0,High
+10.10.10.30,lab-web-01,443/tcp,Microsoft Outlook Elevation of Privilege,CVE-2023-23397,9.8,High
+10.10.10.31,lab-db-01,22/tcp,SSH Terrapin Prefix Truncation,CVE-2023-48795,5.9,Medium
+10.10.10.31,lab-db-01,3000/tcp,moment.js Regular Expression Denial of Service,CVE-2022-24713,7.5,Medium
+10.10.10.32,lab-app-01,5000/tcp,urllib3 Regular Expression Denial of Service,CVE-2021-33503,7.5,Medium
+10.10.10.32,lab-app-01,443/tcp,TLS Version 1.0 Protocol Detection,,6.5,Medium

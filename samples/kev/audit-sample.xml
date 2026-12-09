@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC sample only. Hosts 10.10.20.10-12 do not exist. Created for
+     testing kevprioritizer.py audit mode — never run Nmap against a real
+     target without written permission. -->
+<nmaprun scanner="nmap" version="7.94">
+<host><status state="up"/>
+<address addr="10.10.20.10" addrtype="ipv4"/>
+<ports>
+<port protocol="tcp" portid="23"><state state="open"/>
+<service name="telnet"/>
+</port>
+<port protocol="tcp" portid="21"><state state="open"/>
+<service name="ftp" product="vsftpd" version="2.3.4"/>
+</port>
+<port protocol="tcp" portid="22"><state state="open"/>
+<service name="ssh" product="OpenSSH" version="7.2p2"/>
+</port>
+<port protocol="tcp" portid="80"><state state="open"/>
+<service name="http" product="Apache httpd" version="2.4.29"/>
+</port>
+<port protocol="tcp" portid="445"><state state="open"/>
+<service name="microsoft-ds" product="Microsoft Windows SMB"/>
+<script id="vulners" output="&#10;  microsoft-ds:&#10;    CVE-2017-0144    8.1    https://vulners.com/cve/CVE-2017-0144&#10;    CVE-2020-1472    10.0    https://vulners.com/cve/CVE-2020-1472"/>
+</port>
+<port protocol="tcp" portid="3389"><state state="open"/>
+<service name="ms-wbt-server" product="Microsoft Terminal Services"/>
+<script id="vulners" output="&#10;  ms-wbt-server:&#10;    CVE-2019-0708    9.8    https://vulners.com/cve/CVE-2019-0708"/>
+</port>
+</ports>
+</host>
+<host><status state="up"/>
+<address addr="10.10.20.11" addrtype="ipv4"/>
+<ports>
+<port protocol="tcp" portid="27017"><state state="open"/>
+<service name="mongodb" product="MongoDB"/>
+</port>
+<port protocol="tcp" portid="6379"><state state="open"/>
+<service name="redis" product="Redis"/>
+</port>
+<port protocol="tcp" portid="80"><state state="open"/>
+<service name="http" product="nginx" version="1.18.0"/>
+</port>
+<port protocol="tcp" portid="22"><state state="open"/>
+<service name="ssh" product="OpenSSH" version="8.9p1"/>
+</port>
+</ports>
+</host>
+<host><status state="up"/>
+<address addr="10.10.20.12" addrtype="ipv4"/>
+<ports>
+<port protocol="tcp" portid="5900"><state state="open"/>
+<service name="vnc" product="RealVNC"/>
+</port>
+<port protocol="tcp" portid="443"><state state="open"/>
+<service name="https" product="nginx" version="1.25.0"/>
+</port>
+</ports>
+</host>
+</nmaprun>

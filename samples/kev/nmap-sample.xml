@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC sample only. Hosts 10.10.10.20-22 do not exist. Created for
+     testing kevprioritizer.py — never run Nmap against a real target without
+     written permission. -->
+<nmaprun scanner="nmap" version="7.94">
+<host><status state="up"/>
+<address addr="10.10.10.20" addrtype="ipv4"/>
+<ports>
+<port protocol="tcp" portid="445"><state state="open"/>
+<service name="microsoft-ds" product="Microsoft Windows SMB"/>
+<script id="vulners" output="&#10;  microsoft-ds:&#10;    CVE-2017-0144    8.1    https://vulners.com/cve/CVE-2017-0144&#10;    CVE-2020-1472    10.0    https://vulners.com/cve/CVE-2020-1472"/>
+</port>
+<port protocol="tcp" portid="3389"><state state="open"/>
+<service name="ms-wbt-server" product="Microsoft Terminal Services"/>
+<script id="vulners" output="&#10;  ms-wbt-server:&#10;    CVE-2019-0708    9.8    https://vulners.com/cve/CVE-2019-0708"/>
+</port>
+</ports>
+</host>
+<host><status state="up"/>
+<address addr="10.10.10.21" addrtype="ipv4"/>
+<ports>
+<port protocol="tcp" portid="8080"><state state="open"/>
+<service name="http-proxy" product="Apache Tomcat"/>
+<script id="vulners" output="&#10;  http-proxy:&#10;    CVE-2021-44228    10.0    https://vulners.com/cve/CVE-2021-44228&#10;    CVE-2021-31805    9.8    https://vulners.com/cve/CVE-2021-31805"/>
+</port>
+</ports>
+</host>
+<host><status state="up"/>
+<address addr="10.10.10.22" addrtype="ipv4"/>
+<ports>
+<port protocol="tcp" portid="22"><state state="open"/>
+<service name="ssh" product="OpenSSH" version="8.9p1"/>
+<script id="vulners" output="&#10;  ssh:&#10;    CVE-2023-48795    5.9    https://vulners.com/cve/CVE-2023-48795"/>
+</port>
+<port protocol="tcp" portid="80"><state state="open"/>
+<service name="http" product="nginx"/>
+<!-- No vulners script output here: Nmap alone proves nothing about this port. -->
+</port>
+</ports>
+</host>
+</nmaprun>
