@@ -1,0 +1,22 @@
+{
+  "expected": {
+    "choke_top_edge": "Helpdesk|GENERIC_ALL|IT-Admins",
+    "connection_fix_cost": 4,
+    "most_likely_probability": 1.0,
+    "paths": 19,
+    "shared_cost": 4,
+    "reachability_exact": {
+      "Domain Admins": 1.0,
+      "cloud-admin": 1.0
+    }
+  },
+  "inputs": {
+    "ad": "samples/bloodhound",
+    "cloud": "samples/cloud/aws-iam.json",
+    "data": "data",
+    "k8s": null,
+    "nessus": "samples/lab-nessus.csv"
+  },
+  "lab": "lab-01-corp",
+  "notes": "Hand-verified against lab/LAB.md. The shared-cost ILP finds an alternative cost-4 optimum (disable dev-backup + remove a.smith from Domain Admins) that the edge-cost min-cut cannot express."
+}
